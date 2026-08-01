@@ -571,7 +571,7 @@ msgstr ""
 
 msgid ""
 "Mutated.\n"
-"After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
+"[reaction] After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
 msgstr ""
 "Mutée.\n"
 "[reaction] Après qu'un symbole est révélé lors d'un test de compétence dans votre lieu, inclinez le Joyau d'Aureolus : piochez 1 carte ou gagnez 2 ressources."

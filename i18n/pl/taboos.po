@@ -467,7 +467,7 @@ msgstr ""
 
 msgid ""
 "Mutated.\n"
-"After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
+"[reaction] After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
 msgstr ""
 "Zmutowana.\n"
 "Wyczerp Klejnot Aureolusa po tym, jak podczas testu umiejętności w twojej lokalizacji zostanie odkryty dowolny symbol: dobierasz 1 kartę lub zyskujesz 2 żetony zasobów."

@@ -476,7 +476,7 @@ msgstr ""
 
 msgid ""
 "Mutated.\n"
-"After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
+"[reaction] After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
 msgstr ""
 "Изменённый.\n"
 "[reaction] После того как при проверке в вашей локации вытянут жетон с символом, поверните «Камень Ауреола»: Возьмите 1 карту либо получите 2 ресурса."

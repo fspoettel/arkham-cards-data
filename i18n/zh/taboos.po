@@ -469,7 +469,7 @@ msgstr ""
 
 msgid ""
 "Mutated.\n"
-"After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
+"[reaction] After a symbol is revealed during a skill test at your location, exhaust Jewel of Aureolus: Draw 1 card or gain 2 resources."
 msgstr ""
 "變異。\n"
 "[reaction]在你所在地點的技能檢定期間，抽出一個符號後，消耗奧魯斯的珠寶：抽取1張卡牌，或獲得2個資源。"
