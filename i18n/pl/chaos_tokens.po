@@ -302,13 +302,13 @@ msgid "2 plus the number of Innocent Revelers underneath the agenda deck"
 msgstr "2 plus liczba Niewinnych biesiadników znajdujących się pod talią tajemnic"
 
 msgid "The strength of the abyss"
-msgstr ""
+msgstr "Siła otchłani"
 
 msgid "Add 1 strength to the abyss"
-msgstr ""
+msgstr "Dodaj 1 siły do otchłani"
 
 msgid "1 more than the strength of the abyss"
-msgstr ""
+msgstr "o 1 więcej niż siła otchłani"
 
 msgid "The number of [[Guest]] enemies in play"
 msgstr "Liczba wrogów z cechą [[Gość]] w grze"
@@ -968,4 +968,10 @@ msgid "Number of [[Spectral]] locations in play"
 msgstr ""
 
 msgid "There is a [[Geist]] enemy at your location"
+msgstr ""
+
+msgid "There is a [blood] token sealed on you"
+msgstr ""
+
+msgid "Number of [blood] tokens sealed on you"
 msgstr ""

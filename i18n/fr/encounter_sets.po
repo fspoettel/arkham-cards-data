@@ -1401,3 +1401,57 @@ msgstr "Tourment"
 
 msgid "Bystanders"
 msgstr "Témoins"
+
+msgid "River of Blood"
+msgstr "Rivière de Sang"
+
+msgid "New Horizons"
+msgstr "Nouveaux Horizons"
+
+msgid "Blood Money"
+msgstr "L'Argent du Sang"
+
+msgid "Afflicted"
+msgstr "Affecté"
+
+msgid "Agents of Zburamoarte"
+msgstr "Agents de Zouramoarte"
+
+msgid "Blood Blight"
+msgstr "Sang Corrompu"
+
+msgid "Blood Moon"
+msgstr "Lune de Sang"
+
+msgid "Bloodthirst"
+msgstr "Soif de Sang"
+
+msgid "Children of Blood"
+msgstr "Enfants du Sang"
+
+msgid "Friends in Low Places"
+msgstr "Des Amis Peu Recommandables"
+
+msgid "Hunted"
+msgstr "Pourchassé"
+
+msgid "Infected"
+msgstr "Infecté"
+
+msgid "Misinformation"
+msgstr "Désinformation"
+
+msgid "Mongrels"
+msgstr "Hybrides"
+
+msgid "Preyed Upon"
+msgstr "Prédation"
+
+msgid "Sanguine Secrets"
+msgstr "Secrets Sanguins"
+
+msgid "Stalked"
+msgstr "Traqué"
+
+msgid "Vermin"
+msgstr "Vermine"
