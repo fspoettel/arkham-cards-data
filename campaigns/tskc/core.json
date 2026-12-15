@@ -1209,6 +1209,24 @@
                 "text": "dummy"
               }
             ]
+          },
+          {
+            "id": "the_turning_gear",
+            "text": "The Turning Gear",
+            "condition": {
+              "type": "scarlet_key",
+              "scarlet_key": "the_turning_gear",
+              "status": "investigator",
+              "options": [{ "boolCondition": true }]
+            },
+            "effects": [
+              {
+                "type": "campaign_log",
+                "section": "hidden",
+                "id": "the_turning_gear_stolen",
+                "text": "dummy"
+              }
+            ]
           }
         ]
       }
@@ -1431,6 +1449,25 @@
                 "enemy_code": "ztsk_thorne"
               }
             ]
+          },
+          {
+            "id": "the_turning_gear",
+            "text": "The Turning Gear",
+            "condition": {
+              "type": "scarlet_key",
+              "scarlet_key": "the_turning_gear",
+              "status": "investigator",
+              "options": [{ "boolCondition": true }]
+            },
+            "effects": [
+              {
+                "type": "scarlet_key",
+                "section": "keys",
+                "scarlet_key": "the_turning_gear",
+                "bearer_type": "enemy",
+                "enemy_code": "ztsk_thorne"
+              }
+            ]
           }
         ]
       }
@@ -1641,6 +1678,24 @@
                 "type": "campaign_log",
                 "section": "hidden",
                 "id": "wellpspring_of_fortune_stolen",
+                "text": "dummy"
+              }
+            ]
+          },
+          {
+            "id": "the_turning_gear",
+            "text": "The Turning Gear",
+            "condition": {
+              "type": "scarlet_key",
+              "scarlet_key": "the_turning_gear",
+              "status": "investigator",
+              "options": [{ "boolCondition": true }]
+            },
+            "effects": [
+              {
+                "type": "campaign_log",
+                "section": "hidden",
+                "id": "the_turning_gear_stolen",
                 "text": "dummy"
               }
             ]

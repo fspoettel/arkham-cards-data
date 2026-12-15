@@ -830,7 +830,8 @@
         "bless",
         "curse",
         "frost",
-        "blood"
+        "blood",
+        "moon"
       ]
     },
     "campaignResult": {
@@ -1394,6 +1395,9 @@
           "type": "string"
         },
         "condition": {
+          "$ref": "condition.schema.json#/definitions/investigatorChoiceCondition"
+        },
+        "required_condition": {
           "$ref": "condition.schema.json#/definitions/investigatorChoiceCondition"
         },
         "border": {

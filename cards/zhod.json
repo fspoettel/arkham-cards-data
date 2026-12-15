@@ -5,16 +5,36 @@
     "code": "zhod_00001",
     "deck_limit": 1,
     "deck_options": [
-      { "faction": ["seeker", "neutral"], "level": { "min": 0, "max": 5 } },
       {
-          "text": ["<b>Parley\\.<\\/b>"],
-          "level": { "min": 0, "max": 5 }
+        "faction": [
+          "seeker",
+          "neutral"
+        ],
+        "level": {
+          "min": 0,
+          "max": 5
+        }
       },
       {
-          "faction": ["guardian", "rogue"],
-          "level": { "min": 0, "max": 0 },
-          "limit": 5,
-          "error": "You cannot have more than 5 level 0 Guardian and/or Rogue cards"
+        "text": [
+          "<b>Parley\\.<\\/b>"
+        ],
+        "level": {
+          "min": 0,
+          "max": 5
+        }
+      },
+      {
+        "faction": [
+          "guardian",
+          "rogue"
+        ],
+        "level": {
+          "min": 0,
+          "max": 0
+        },
+        "limit": 5,
+        "error": "You cannot have more than 5 level 0 Guardian and/or Rogue cards"
       }
     ],
     "deck_requirements": "size:30, card:zhod_00002, card:zhod_00003, random:subtype:basicweakness",
@@ -37,7 +57,8 @@
     "subname": "The Anthropologist",
     "text": "You start the game with Ask the Right Questions in play.\nReduce the difficulty of skill tests you perform during 'parley' actions by 2.\n[elder_sign] effect: +1. If this test is successful, place 1 secret on Ask the Right Questions, if able.",
     "traits": "Wayfarer. Miskatonic.",
-    "type_code": "investigator"
+    "type_code": "investigator",
+    "uuid": "6deeb83b-f242-4ac7-9d7c-42e0f3361818"
   },
   {
     "code": "zhod_00002",
@@ -56,9 +77,9 @@
     "skill_intellect": 1,
     "skill_wild": 1,
     "text": "Julian Herbert deck only. Uses (3 secrets).\n[action] If there is an [[Ally]], [[Humanoid]] or [[Bystander]] scenario card at your location, spend 1 secret and exhaust Ask the Right Questions: <b>Parley.</b> Test [intellect](X), where X is your location's shroud value. If you succeed, you may (choose one):\n- Discover 1 clue at your location.\n- Draw 1 card for each point you succeed by (to a maximum of 3).\n- Gain 1 resource for each point you succeed by (to a maximum of 3).",
-    "type_code": "asset"
+    "type_code": "asset",
+    "uuid": "a1c2961a-7ced-4faa-a1a4-0bd3f1cf388a"
   },
-
   {
     "code": "zhod_00003",
     "deck_limit": 1,
@@ -73,10 +94,12 @@
     "subtype_code": "weakness",
     "text": "Julian Herbert deck only.\n<b>Revelation</b> - Put Questions Without Answers into play in you threat area.\n<b>Forced</b> - At the end of your turn: Take 1 horror.\n[action] If another investigator, an [[Ally]] asset or an [[Ally]], [[Humanoid]] or [[Bystander]] scenario card is at your location: <b>Parley.</b> Test [intellect](4). If you succeed, discard Questions Without Answers.",
     "traits": "Madness. Mystery.",
-    "type_code": "treachery"
+    "type_code": "treachery",
+    "uuid": "5a862b5e-e6aa-4299-a6da-d0f1c720a5b2"
   },
   {
     "code": "zhod_00026",
+    "uuid": "2fdf811a-0dfe-4073-bc2e-411af6fd7c84",
     "cost": 0,
     "encounter_code": "zhod_africa_is_watching",
     "encounter_position": 23,
@@ -111,12 +134,14 @@
     "subname": "Call of the Ancestors",
     "text": "Permanent.\n[fast]: Search your bonded cards for The Ancestors Have Heard You, and add it to your hand. Exile Kudu Horn.",
     "traits": "Item. Relic. Blessed.",
-    "type_code": "asset"
+    "type_code": "asset",
+    "uuid": "877ce404-c1ec-4c07-859d-a478c115bcda"
   },
   {
     "back_flavor": "This vast expanse of wilderness seems unchanged since the dawn of humanity. It could remain so long after people no longer walk the earth.",
     "clues": 0,
     "code": "zhod_00052",
+    "uuid": "88f371e1-6cc4-45b9-8962-166a5cc0d750",
     "double_sided": true,
     "encounter_code": "zhod_to_the_heart_of_the_congo",
     "encounter_position": 20,
@@ -135,6 +160,7 @@
     "back_flavor": "This vast expanse of wilderness seems unchanged since the dawn of humanity. It could remain so long after people no longer walk the earth.",
     "clues": 1,
     "code": "zhod_00053",
+    "uuid": "0a112982-a82d-4dff-b090-5166aaa45a60",
     "double_sided": true,
     "encounter_code": "zhod_to_the_heart_of_the_congo",
     "encounter_position": 21,
@@ -155,6 +181,7 @@
     "back_flavor": "This vast expanse of wilderness seems unchanged since the dawn of humanity. It could remain so long after people no longer walk the earth.",
     "clues": 1,
     "code": "zhod_00054",
+    "uuid": "8cbc5d1a-484f-4e4a-a218-3d98f3e0e490",
     "double_sided": true,
     "encounter_code": "zhod_to_the_heart_of_the_congo",
     "encounter_position": 22,
@@ -166,7 +193,7 @@
     "position": 54,
     "quantity": 1,
     "shroud": 4,
-    "traits": "Plains.",
+    "traits": "River. Plains.",
     "subname": "Waterfalls",
     "text": "<b>Forced</b> - At the end of your turn, if you are at Savannah (Waterfalls): Test [agility](3). If you fail, take 1 damage.",
     "type_code": "location"
@@ -191,12 +218,12 @@
     "skill_wild": 1,
     "skill_willpower": 1,
     "slot": "Ally",
-    "subname": "Call of the Ancestors",
+    "subname": "Experienced Adventurer",
     "text": "You get +1 [willpower] and +1 [combat].",
     "traits": "Ally. Drifter. Veteran.",
-    "type_code": "asset"
+    "type_code": "asset",
+    "uuid": "7afc6b92-6fd9-4e4b-bda8-5d4013fd9210"
   },
-
   {
     "code": "zhod_00069",
     "deck_limit": 1,
@@ -212,7 +239,8 @@
     "subtype_code": "weakness",
     "text": "<b>Revelation</b> - Put Cacophony of a Thousand Goats into play in your threat area. [[Humanoid]] enemies also count as [[Monster]] enemies for you.\n<b>Forced</b> - When a [[Monster]] enemy would attack you: Take 1 hoiror.\n[action]: Test [willpower] or [intellect] (4). If you succeed, discard Cacophony of a Thousand Goats.",
     "traits": "Madness.",
-    "type_code": "treachery"
+    "type_code": "treachery",
+    "uuid": "50131313-eccf-4ebe-96b4-55b875454c17"
   },
   {
     "code": "zhod_00129",
@@ -234,11 +262,13 @@
     "slot": "Hand",
     "subname": "Annotated By a Mad Russian",
     "text": "You get +1 [willpower] and +1 [intellect].\nYou get -1 Sanity.\n[reaction] When an investigator at your location takes a skill test to fight a [[Darkness]] enemy, exhaust The Harlequin's Journal: That investigator gets +1 skill value for this test.",
-    "traits": "Item. Book. Relic. Darkness.",
-    "type_code": "asset"
+    "traits": "Item. Tome. Relic. Darkness.",
+    "type_code": "asset",
+    "uuid": "e7765376-9447-4f78-b6fc-e29e250dbbe2"
   },
   {
     "code": "zhod_00130",
+    "uuid": "eb1a0074-21d5-4afa-9ed7-01def7e0d3a2",
     "cost": 2,
     "deck_limit": 1,
     "encounter_code": "zhod_the_avatar_of_darkness",
@@ -260,6 +290,7 @@
   },
   {
     "code": "zhod_00139b",
+    "uuid": "1eb91828-d7d4-4640-b7a4-a6d0e3403283-back",
     "faction_code": "mythos",
     "encounter_code": "zhod_the_darkness",
     "hidden": true,
@@ -286,7 +317,8 @@
     "subtype_code": "weakness",
     "text": "Permanent.\nMaximum of 5 horror on Darkness Calls.\n<b>Forced</b> - If there is no horror on Darkness Calls: Flip this card and resolve the text on the other side.",
     "traits": "Madness.",
-    "type_code": "asset"
+    "type_code": "asset",
+    "uuid": "1eb91828-d7d4-4640-b7a4-a6d0e3403283"
   },
   {
     "code": "zhod_00140",
@@ -302,7 +334,8 @@
     "subtype_code": "weakness",
     "text": "<b>Revelation</b> - Put Submerged by the Darkness into play in your threat area.\nYou cannot draw cards or gain resources.\n[action]: Test [willpower](3). If you succeed, discard Submerged by the Darkness.",
     "traits": "Darkness. Madness.",
-    "type_code": "treachery"
+    "type_code": "treachery",
+    "uuid": "83743c14-c79d-4109-9ca7-99ea4d65f68c"
   },
   {
     "code": "zhod_00146",
@@ -324,6 +357,7 @@
     "subname": "Traditional Spear and Shield",
     "text": "[action] <b>Fight.</b> You get +1 [combat] and ignore the Retaliate keyword on enemies for this attack. If you succeed by 1 or more, this attack deals +1 damage.\n[action] Place 1 damage on Congolese Warrior Equipment: <b>Evade.</b> Use your [combat] instead of [agility] and ignore the Alert keyword on enemies for this evasion attempt.",
     "traits": "Item. Weapon. Melee.",
-    "type_code": "asset"
+    "type_code": "asset",
+    "uuid": "948308b6-9034-4231-a759-e019b27d60f2"
   }
 ]

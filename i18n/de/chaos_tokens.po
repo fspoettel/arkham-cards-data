@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 msgid "Number of [[Ghoul]] enemies at your location."
 msgstr "Anzahl der [[Ghul]]-Gegner an deinem Ort."
@@ -509,7 +509,7 @@ msgid "The Jabberwock is in play"
 msgstr "Der Schebberoch befindet sich im Spiel"
 
 msgid "At least 1[investigator] total tokens on the scenario card"
-msgstr " 1[investigator] oder mehr Marker auf der Szenarioübersichtskarte"
+msgstr "1[investigator] oder mehr Marker auf der Szenarioübersichtskarte"
 
 msgid "Not an equal number of damage and horror tokens on the scenario card"
 msgstr "Ungleich viele Schadensmaker und Horrormarker auf der Szenarioübersichtskarte"
@@ -971,7 +971,73 @@ msgid "There is a [[Geist]] enemy at your location"
 msgstr ""
 
 msgid "There is a [blood] token sealed on you"
-msgstr ""
+msgstr "Auf dir ist ein [blood]-Marker versiegelt"
 
 msgid "Number of [blood] tokens sealed on you"
+msgstr "Anzahl auf dir versiegelter [blood]-Marker"
+
+msgid "[[Syndicate]] enemy at your location"
+msgstr "[[Syndikat]]-Gegner an deinem Ort"
+
+msgid "At an [[Otherworld]] location"
+msgstr "An einem [[Anderswelt]]-Ort"
+
+msgid "The number of [[Creature]] enemies in play"
+msgstr ""
+
+msgid "Test against a [[Creature]] enemy"
+msgstr ""
+
+msgid "1 + the number of [[Creature]] enemies in play"
+msgstr ""
+
+msgid "The number of locations connected to Circus Encampment"
+msgstr ""
+
+msgid "[moon] token revealed during this test"
+msgstr ""
+
+msgid "1 + the number of locations connected to Circus Encampment"
+msgstr ""
+
+msgid "Half the number of [[Bystander]] cards in the victory display (rounded up)"
+msgstr ""
+
+msgid "1 + half the number of [[Bystander]] cards in the victory display (rounded up)"
+msgstr ""
+
+msgid "Half the doom in play (rounded up)"
+msgstr ""
+
+msgid "1 + half the doom in play (rounded up)"
+msgstr ""
+
+msgid "5 or more resources on the scenario reference card"
+msgstr ""
+
+msgid "Test against an [[Elite]] enemy"
+msgstr ""
+
+msgid "Half the number of vices you have (rounded up)"
+msgstr ""
+
+msgid "Investigation attempt"
+msgstr ""
+
+msgid "[[Cultist]] enemy at your location"
+msgstr ""
+
+msgid "Test is part of a parley action"
+msgstr ""
+
+msgid "1 + half the number of vices you have (rounded up)"
+msgstr ""
+
+msgid "[[Monster]] or [[Cultist]] enemy in your row"
+msgstr ""
+
+msgid "Number of [moon] tokens sealed on investigator cards at your location"
+msgstr ""
+
+msgid "1 + number of [moon] tokens sealed on investigator cards at your location"
 msgstr ""

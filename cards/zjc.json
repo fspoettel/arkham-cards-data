@@ -2,6 +2,7 @@
   {
     "back_text": "Hard / Expert\n[skull]: -1. After this test is resolved, each readied [[Cultist]] enemy moves one location away from you.\n[cultist]: Reveal another token. If you fail this test discard an asset you control.\n[tablet]: -2. If you fail, ready the nearest exhausted [[Monster]] enemy; if it engages you, it attacks.\n[elder_thing]: -4. If you succeed, discard an [[Omen]] in play if you are at a [[Resonant]] location.",
     "code": "zjc_00001",
+    "uuid": "420ed4d6-2bb1-471b-b616-46959a5ccf82",
     "double_sided": true,
     "encounter_code": "lost_cathedral",
     "encounter_position": 1,
@@ -18,6 +19,7 @@
     "back_name": "Atonal Chords",
     "back_text": "Search the encounter deck for a Discordant Piping treachery. Attach it to the current Act.\nIf there is already a copy of Discordant Piping attached to the current Act, Investigators who have taken any horror must test [willpower](2). If you fail, take one direct horror or lose half your resources, rounded up.",
     "code": "zjc_00002",
+    "uuid": "8db4679c-5f72-4f2c-85b9-eb7e1f88fedb",
     "doom": 4,
     "double_sided": true,
     "encounter_code": "lost_cathedral",
@@ -34,6 +36,7 @@
   {
     "back_link": "zjc_00003b",
     "code": "zjc_00003",
+    "uuid": "8eb25044-c47a-4460-a71c-fd1dc29faf27",
     "doom": 8,
     "double_sided": false,
     "encounter_code": "lost_cathedral",
@@ -49,6 +52,7 @@
   },
   {
     "code": "zjc_00003b",
+    "uuid": "8eb25044-c47a-4460-a71c-fd1dc29faf27-back",
     "encounter_code": "lost_cathedral",
     "encounter_position": 3,
     "enemy_damage": 2,
@@ -75,6 +79,7 @@
     "back_name": "Transcendental Metamorphosis",
     "back_text": "If <b>Isabelle Barnes: Captive</b> is in play, remove her from the game.\nSpawn the set aside enemy <b>Isabelle Barnes: The Virtuoso at the Gates of Dawn</b> in the Ampitheatre.\n- Remove all [[Woods]] locations from the game. Enemies in [[Woods]] locations are discarded. Investigators in [[Woods]] locations are moved to Cathedral Entrance.\n- Shuffle the encounter discard pile into the encounter deck.",
     "code": "zjc_00004",
+    "uuid": "734e23a6-5476-4e66-95c1-2711ef9090b5",
     "doom": 4,
     "double_sided": false,
     "encounter_code": "lost_cathedral",
@@ -93,6 +98,7 @@
     "back_name": "Tarantellasmic Fugue",
     "back_text": "<b>(→R3)</b>",
     "code": "zjc_00005",
+    "uuid": "96074cc3-3557-4645-bfe6-819148dfb10b",
     "doom": 6,
     "double_sided": false,
     "encounter_code": "lost_cathedral",
@@ -113,6 +119,7 @@
     "back_text": "- Put the set aside Inner Chamber, Wine Cellar, Balcony, Organ Room, and Ampitheatre locations into play.\n- Spawn the set aside <b>Herald of the Green Man</b> enemies into play each at a different random Inner Chamber, Wine Cellar, Balcony, or Organ Room location.\n- Shuffle the encounter discard into the encounter deck.",
     "clues": 2,
     "code": "zjc_00006",
+    "uuid": "2461b27c-3c45-40d3-a9be-546141becdd0",
     "double_sided": false,
     "encounter_code": "lost_cathedral",
     "encounter_position": 6,
@@ -132,6 +139,7 @@
     "back_text": "- If investigators cannot spend at least 3[per_investigator] clues, flip this card back to Act 2a. Having reached the Ampitheatre, you have little idea what to do next and must search for more information.\n- If investigators spend 5[per_investigator] clues or more and it is not Agenda 4, spawn the set-aside <b>Isabelle Barnes: Captive</b> card in the Ampitheatre.\n- If investigators spent less than 5[per_investigator] clues, and it is not Agenda 3 or 4, remove all doom in play and advance to Agenda 2b. Shuffle the encounter discard pile into the encounter deck.",
     "clues": -2,
     "code": "zjc_00007",
+    "uuid": "237d04db-55ba-4482-a9fe-b7e2a92b4532",
     "double_sided": false,
     "encounter_code": "lost_cathedral",
     "encounter_position": 7,
@@ -151,6 +159,7 @@
     "back_text": "<b>(→R4)</b>",
     "clues": -2,
     "code": "zjc_00008",
+    "uuid": "ab52a0ae-c468-4c92-9247-88126c826f5a",
     "double_sided": false,
     "encounter_code": "lost_cathedral",
     "encounter_position": 8,
@@ -168,6 +177,7 @@
     "back_flavor": "A fairly unexceptional wine cellar appears to be at the end of the steps below.\nNo matter the religion, there's always alcohol involved. Just why is that, anyway?\nWatch out. It's dark.",
     "clues": 1,
     "code": "zjc_00009",
+    "uuid": "9fac35d4-2e11-411f-b214-00944aeabe80",
     "double_sided": true,
     "flavor": "As excellent as you would expect from the Green Man himself. This should take the edge off. Now, where's Izzie again?",
     "encounter_code": "lost_cathedral",
@@ -185,6 +195,7 @@
     "back_flavor": "A fairly unexceptional wine cellar appears to be at the end of the steps below.\nNo matter the religion, there's always alcohol involved. Just why is that, anyway?\nWatch out. It's dark.",
     "clues": 1,
     "code": "zjc_00010",
+    "uuid": "80da2623-7c87-4cd1-8feb-bbbc6bd3a4ae",
     "double_sided": true,
     "flavor": "As excellent as you would expect from the Green Man himself. This should take the edge off. Now, where's Izzie again?",
     "encounter_code": "lost_cathedral",
@@ -202,6 +213,7 @@
     "back_flavor": "This room appears to be ceremonial in nature. You wonder if there is anything here that might help Izzie.",
     "clues": 2,
     "code": "zjc_00011",
+    "uuid": "2dfdd1a8-63f9-4526-bf15-ffb1351c9bc1",
     "double_sided": true,
     "flavor": "Trinkets and doodads are displayed here as if they are fated for some grand purpose. Maybe there is something of use.",
     "encounter_code": "lost_cathedral",
@@ -219,6 +231,7 @@
     "back_flavor": "This room appears to be ceremonial in nature. You wonder if there is anything here that might help Izzie.",
     "clues": 2,
     "code": "zjc_00012",
+    "uuid": "5600f508-26fd-4444-8e62-5f307a22879c",
     "double_sided": true,
     "flavor": "Trinkets and doodads are displayed here as if they are fated for some grand purpose. Maybe there is something of use.",
     "encounter_code": "lost_cathedral",
@@ -236,6 +249,7 @@
     "back_flavor": "At one time it looks as if this organ may have been used for regular mass services. You are loath to think how patient the Green Man must be to have seen entire religious sanctuaries be erected and fall into disrepair. His worshippers scheme into the far-flung future; the lives of two sisters mere blips in the vast ocean of time.",
     "clues": 2,
     "code": "zjc_00013",
+    "uuid": "79563b85-c2ea-452f-98a4-41e2801c3502",
     "double_sided": true,
     "flavor": "Trinkets and doodads are displayed here as if they are fated for some grand purpose. Maybe there is something of use.",
     "encounter_code": "lost_cathedral",
@@ -254,6 +268,7 @@
     "back_flavor": "At one time it looks as if this organ may have been used for regular mass services. You are loath to think how patient the Green Man must be to have seen entire religious sanctuaries be erected and fall into disrepair. His worshippers scheme into the far-flung future; the lives of two sisters mere blips in the vast ocean of time.",
     "clues": 2,
     "code": "zjc_00014",
+    "uuid": "41c01f13-76ab-4f72-8d68-a289c88cb55f",
     "double_sided": true,
     "flavor": "Trinkets and doodads are displayed here as if they are fated for some grand purpose. Maybe there is something of use.",
     "encounter_code": "lost_cathedral",
@@ -272,6 +287,7 @@
     "back_flavor": "A small stairwell leads to a viewing balcony above. The balastrade is held together by a growth of tangled vines.\nPerhaps a bird's eye view of the area below will offer some clues as to Izzie's location.",
     "clues": 1,
     "code": "zjc_00015",
+    "uuid": "7ff2a78a-5981-4ef4-82ff-6ad1e7bc3bae",
     "double_sided": true,
     "flavor": "A small balcony, there is not much here except a lovely view of the Ampitheatre below.",
     "encounter_code": "lost_cathedral",
@@ -289,6 +305,7 @@
     "back_flavor": "A small stairwell leads to a viewing balcony above. The balastrade is held together by a growth of tangled vines.\nPerhaps a bird's eye view of the area below will offer some clues as to Izzie's location.",
     "clues": 1,
     "code": "zjc_00016",
+    "uuid": "ba31e7c1-9202-4331-b4f5-53487fb32659",
     "double_sided": true,
     "flavor": "A small balcony, there is not much here except a lovely view of the Ampitheatre below.",
     "encounter_code": "lost_cathedral",
@@ -306,6 +323,7 @@
     "back_flavor": "The empty ampitheatre ominously awaits a grand performance. Is that piping coming from behind the curtain? It's difficult to tell as the music, if it can be called that, is echoing throughout the chambers.",
     "clues": 2,
     "code": "zjc_00017",
+    "uuid": "0b5acc80-d3b7-4e3c-879a-e62999deecfe",
     "double_sided": true,
     "encounter_code": "lost_cathedral",
     "encounter_position": 17,
@@ -323,6 +341,7 @@
     "clues": 2,
     "clues_fixed": true,
     "code": "zjc_00018",
+    "uuid": "d67ea7fe-3a71-4f2c-959b-50c37d2e8e7b",
     "double_sided": true,
     "encounter_code": "lost_cathedral",
     "encounter_position": 18,
@@ -340,6 +359,7 @@
     "clues": 4,
     "clues_fixed": true,
     "code": "zjc_00019",
+    "uuid": "946c861c-dd22-4d51-b0c3-180529499470",
     "double_sided": true,
     "encounter_code": "lost_cathedral",
     "encounter_position": 19,
@@ -359,6 +379,7 @@
     "clues": 2,
     "clues_fixed": true,
     "code": "zjc_00020",
+    "uuid": "5f1a6298-bb4f-44fc-8597-dba91cca031f",
     "double_sided": true,
     "encounter_code": "lost_cathedral",
     "encounter_position": 20,
@@ -373,7 +394,6 @@
     "type_code": "location",
     "victory": 1
   },
-
   {
     "alternate_required_code": "02011",
     "code": "zjc_00021",
@@ -389,7 +409,8 @@
     "text": "Jenny Barnes deck only.\n<b>Revelation</b> - Test [willpower](4): If you fail, put Aimless into your threat area.\nWhile aimless is in your threat area, at the start of your turn you must (choose one): not spend resources this turn OR lose one action this turn.\n<b>Forced</b> - At the end of your turn, discard a card from your hand and discard aimless.",
     "traits": "Flaw.",
     "type_code": "treachery",
-    "version": 2
+    "version": 2,
+    "uuid": "88f15352-e764-4c54-9e15-29361a3bd26e"
   },
   {
     "alternate_required_code": "02011",
@@ -406,7 +427,8 @@
     "text": "Jenny Barnes deck only.\n<b>Revelation</b> - Take 1 direct horror. Then, shuffle I Killed Her into your deck.",
     "traits": "Flaw. Madness.",
     "type_code": "treachery",
-    "version": 2
+    "version": 2,
+    "uuid": "010ba404-716c-462c-b191-ae68e0d9c9b2"
   },
   {
     "alternate_required_code": "02011",
@@ -422,7 +444,8 @@
     "text": "Jenny Barnes deck only.\n<b>Revelation</b> - Put Emerald Light into play in your threat area.\nYou cannot commit cards to investigate actions.\n<b>Forced</b> - When you fail an investigate action, discard the card with the highest resource cost from your hand.\n[action][action] Test [willpower](4): If you succeed, discard Emerald Light.",
     "traits": "Mystery.",
     "type_code": "treachery",
-    "version": 2
+    "version": 2,
+    "uuid": "a35a4b5d-b213-4a42-b493-0bac239436e8"
   },
   {
     "alternate_required_code": "02011",
@@ -445,7 +468,8 @@
     "text": "Jenny Barnes deck only.\n[reaction] When you pass a skill test, exhaust Isabelle Barnes: Resolve all effects as if you had succeeded by two or more.",
     "traits": "Ally. Sister. Conspirator.",
     "type_code": "asset",
-    "version": 2
+    "version": 2,
+    "uuid": "d78b906b-609c-4f1c-9749-db999da1e02a"
   },
   {
     "alternate_required_code": "02011",
@@ -462,7 +486,8 @@
     "text": "Jenny Barnes deck only.\n<b>Revelation</b> - Put Lost in Thought into play in your threat area.\n<b>Forced</b> - Before you perform any action, lose a resource or discard a card from your hand.\n[action]: Shuffle Lost in Thought into the top 10 cards of your deck.",
     "traits": "Flaw.",
     "type_code": "treachery",
-    "version": 2
+    "version": 2,
+    "uuid": "a5aa03e0-b665-4263-ae09-71c0e9e18682"
   },
   {
     "code": "zjc_00026",
@@ -482,7 +507,8 @@
     "text": "Jenny Barnes deck only. Uses (X charges).\n[reaction] When you take horror, spend 1 charge and exhaust Izzie's Violin: Deal 1 damage to an enemy at your location.",
     "traits": "Item. Relic.",
     "type_code": "asset",
-    "version": 2
+    "version": 2,
+    "uuid": "d3d67d54-c8dd-4145-8b65-2022ffce1f54"
   },
   {
     "alternate_required_code": "02003",
@@ -492,19 +518,33 @@
     "deck_limit": 1,
     "deck_options": [
       {
-          "faction": ["rogue", "neutral"],
-          "level": { "min": 0, "max": 5 }
+        "faction": [
+          "rogue",
+          "neutral"
+        ],
+        "level": {
+          "min": 0,
+          "max": 5
+        }
       },
       {
-        "trait": ["blessed"],
-        "level": { "min": 0, "max": 3 }
+        "trait": [
+          "blessed"
+        ],
+        "level": {
+          "min": 0,
+          "max": 3
+        }
       },
       {
-          "level": { "min": 0, "max": 0 },
-          "limit": 5,
-          "error": "You cannot have more than 5 cards that are not Rogue or Neutral"
+        "level": {
+          "min": 0,
+          "max": 0
+        },
+        "limit": 5,
+        "error": "You cannot have more than 5 cards that are not Rogue or Neutral"
       }
-  ],
+    ],
     "deck_requirements": "size:30, card:02010, card:zjc_00028, random:subtype:basicweakness",
     "double_sided": true,
     "faction_code": "rogue",
@@ -525,7 +565,8 @@
     "text": "You collect 1 additional resource during each upkeep phase.\n[elder_sign] effect: +1 for each resource you have.",
     "traits": "Paradox. Drifter.",
     "type_code": "investigator",
-    "version": 2
+    "version": 2,
+    "uuid": "78013215-f84d-454e-8892-3346945a58bc"
   },
   {
     "code": "zjc_00028",
@@ -542,6 +583,7 @@
     "text": "Isabelle Barnes deck only.\n<b>Revelation</b> - Put Lost in Thought into play in your threat area.\n<b>Forced</b> - Before you perform any action, lose a resource or discard a card from your hand.\n[action]: Shuffle Lost in Thought into the top 10 cards of your deck.",
     "traits": "Flaw.",
     "type_code": "treachery",
-    "version": 2
+    "version": 2,
+    "uuid": "b6eb83ec-32c9-4563-9e30-4ded7b492d15"
   }
 ]

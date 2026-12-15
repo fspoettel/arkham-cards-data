@@ -3,11 +3,12 @@
     "back_flavor": "A quiet and resourceful girl, Kate worked as a research scientist at Miskatonic University. She and a fellow scientist, Professor Young, were pioneers in the field of dimensional science. However, a lab accident opened a portal to another dimension and a creature emerged. That creature then proceeded to tear Professor Young to pieces. Kate lived, but the memories of that day still haunt her which is why she's determined to keep that from ever happening again.",
     "back_text": "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Seeker cards ([seeker]) level 0-5, cards with \"investigate\" in its text level 0-5, Neutral cards level 0-5, [[Science]] cards level O-3.\n<b>Deckbuilding Requirements</b> (do not count toward deck size): Flux Stabilizer, Dimensional Study, Dimensional Rift, 1 random basic weakness.",
     "code": "zdms_00001",
+    "uuid": "6b8d08d9-df88-4163-89b8-4b54779bbce7",
     "deck_limit": 1,
     "deck_options": [
       { "faction": ["seeker", "neutral"], "level": { "min": 0, "max": 5 } },
       {
-          "text": ["investigate"],
+          "text": ["[Ii]nvestigate"],
           "level": { "min": 0, "max": 5 }
       },
       {
@@ -24,7 +25,7 @@
     "illustrator": "Cristi Balanescu",
     "is_unique": true,
     "name": "Kate Winthrop",
-    "pack_code": "zdms",
+    "pack_code": "zsci",
     "position": 1,
     "quantity": 1,
     "sanity": 9,
@@ -39,12 +40,13 @@
   },
   {
     "code": "zdms_00002",
+    "uuid": "b1933863-69ca-41d6-953b-64a54dd33d51",
     "deck_limit": 1,
     "faction_code": "seeker",
     "illustrator": "Micah Epstein",
     "is_unique": true,
     "name": "Flux Stabilizer",
-    "pack_code": "zdms",
+    "pack_code": "zsci",
     "permanent": true,
     "position": 2,
     "quantity": 1,
@@ -58,11 +60,12 @@
 
   {
     "code": "zdms_00003",
+    "uuid": "2a68f6ff-4659-446d-a575-76a1866c8cbd",
     "deck_limit": 1,
     "faction_code": "seeker",
     "illustrator": "Marc Simonetti",
     "name": "Dimensional Study",
-    "pack_code": "zdms",
+    "pack_code": "zsci",
     "position": 3,
     "quantity": 1,
     "restrictions": "investigator:zdms_00001",
@@ -74,11 +77,12 @@
   },
   {
     "code": "zdms_00004",
+    "uuid": "ac5dc7c7-8396-4525-909b-7fbc40593e95",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Nele Diel",
     "name": "Dimensional Rift",
-    "pack_code": "zdms",
+    "pack_code": "zsci",
     "position": 4,
     "quantity": 1,
     "restrictions": "investigator:zdms_00001",
@@ -93,6 +97,7 @@
     "code": "zdms_00005",
     "bonded_to": "Dimensional Rift",
     "bonded_count": 1,
+    "uuid": "f0c93f89-4251-4c3e-a133-43261e910464",
     "deck_limit": 1,
     "enemy_damage": 1,
     "enemy_fight": 2,
@@ -102,7 +107,7 @@
     "flavor": "A dimensional hunter responsible for shredding Kate's mentor, Professor Young. The last time Kate encountered this creature, it scented her and seems to know exactly where to find her...",
     "illustrator": "Borja Pindado",
     "name": "Rift Walker",
-    "pack_code": "zdms",
+    "pack_code": "zsci",
     "position": 5,
     "quantity": 1,
     "subtype_code": "weakness",
@@ -113,6 +118,7 @@
   {
     "code": "zdms_00006",
     "cost": 3,
+    "uuid": "5ef56cfe-2c3e-47ae-b4c7-9321a56c8f2a",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Lucas Taylor - CERN",
@@ -132,6 +138,7 @@
   {
     "code": "zdms_00007",
     "cost": 1,
+    "uuid": "19cd5cfb-ab61-4814-aa3c-9d1facab0e23",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Josh Riemer",
@@ -148,6 +155,7 @@
   {
     "code": "zdms_00008",
     "cost": 2,
+    "uuid": "fa906f35-7b6e-49a4-a268-fd00a2fc3839",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "European Southern Observatory",
@@ -165,6 +173,7 @@
   {
     "code": "zdms_00009",
     "cost": 0,
+    "uuid": "bd4b0daf-b9cc-46f8-a1ff-0a8b390544ce",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Vidsplay",
@@ -182,6 +191,7 @@
   {
     "code": "zdms_00010",
     "cost": 0,
+    "uuid": "c86f9c84-e904-4787-b0b0-2f109b3f3d8b",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Thinkstock",
@@ -199,6 +209,7 @@
   {
     "code": "zdms_00011",
     "cost": 2,
+    "uuid": "f1d2d513-bd11-4645-9b64-ea478df1db8a",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "TVO",
@@ -216,6 +227,7 @@
   {
     "code": "zdms_00012",
     "cost": 0,
+    "uuid": "d34686c0-f141-4c2b-855c-13927ca27753",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Maxiphoto",
@@ -232,6 +244,7 @@
   {
     "code": "zdms_00013",
     "cost": 0,
+    "uuid": "594bdf55-8610-4a90-b9f5-b372d2ab053e",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Brittany.lee2",
@@ -248,6 +261,7 @@
   {
     "code": "zdms_00014",
     "cost": 0,
+    "uuid": "ea3473e3-c2d6-40e7-bdca-086b80d8ba8e",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "Loz Pycock",
@@ -263,6 +277,7 @@
   {
     "code": "zdms_00015",
     "cost": 2,
+    "uuid": "0f113698-ba23-4fc3-9ecb-d7cae4af76d2",
     "deck_limit": 1,
     "faction_code": "neutral",
     "illustrator": "ESA / Hubble / NASA",

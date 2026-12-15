@@ -1850,7 +1850,6 @@
       }
     ]
   },
-
   {
     "code": "04314",
     "scenario": "shattered_aeons",
@@ -1979,7 +1978,6 @@
       }
     ]
   },
-
   {
     "code": "05043",
     "scenario": "disappearance_at_the_twilight_estate",
@@ -4678,7 +4676,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -4759,7 +4756,6 @@
       }
     ]
   },
-
   {
     "code": "08596",
     "scenario": "to_the_forbidden_peaks",
@@ -5037,52 +5033,52 @@
   },
   {
     "code": "zcos_00001",
-     "scenario": "the_colour_out_of_space",
-     "standard": [
-       {
-         "token": "skull",
-         "type": "condition",
-         "condition": {
-           "default_value": {
-             "modifier": -1
-           },
-           "options": [{
-             "prompt": "Your location is <b>Infected</b>",
-             "modified_value": {
-               "modifier": -3
-             }
-           }]
-         }
-       },
-       {
-         "token": "cultist",
-         "type": "condition",
-         "condition": {
-           "default_value": {
-             "modifier": -2
-           },
-           "options": [{
-             "prompt": "An investigator or Ally has <i>Withered Away</i>",
-             "modified_value": {
-               "modifier": -4
-             }
-           }]
-         }
-       },
-       {
-         "token": "tablet",
-         "value": {
-           "modifier": -2
-         }
-       },
-       {
-         "token": "elder_thing",
-         "value": {
-           "modifier": -3
-         }
-       }
-     ],
-     "hard": [
+    "scenario": "the_colour_out_of_space",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -1
+          },
+          "options": [{
+            "prompt": "Your location is <b>Infected</b>",
+            "modified_value": {
+              "modifier": -3
+            }
+          }]
+        }
+      },
+      {
+        "token": "cultist",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [{
+            "prompt": "An investigator or Ally has <i>Withered Away</i>",
+            "modified_value": {
+              "modifier": -4
+            }
+          }]
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -3
+        }
+      }
+    ],
+    "hard": [
       {
         "token": "skull",
         "type": "condition",
@@ -5128,7 +5124,7 @@
     ]
   },
   {
-   "code": "zcc_00001",
+    "code": "zcc_00001",
     "scenario": "consternation_on_the_constellation",
     "standard": [
       {
@@ -5197,6 +5193,654 @@
         "token": "elder_thing",
         "value": {
           "modifier": -5
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00001",
+    "scenario": "zcx_one_night_only",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "The number of [[Creature]] enemies in play",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -1
+          },
+          "options": [
+            {
+              "prompt": "Test against a [[Creature]] enemy",
+              "modified_value": {
+                "modifier": -3
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + the number of [[Creature]] enemies in play",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "Test against a [[Creature]] enemy",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00017",
+    "scenario": "zcx_primrose_path",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "The number of locations connected to Circus Encampment",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "[moon] token revealed during this test",
+              "modified_value": {
+                "modifier": "auto_fail"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + the number of locations connected to Circus Encampment",
+          "min": 1
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -4
+          },
+          "options": [
+            {
+              "prompt": "[moon] token revealed during this test",
+              "modified_value": {
+                "modifier": "auto_fail"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00040",
+    "scenario": "zcx_harms_way",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "Half the number of [[Bystander]] cards in the victory display (rounded up)",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -2
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + half the number of [[Bystander]] cards in the victory display (rounded up)",
+          "min": 1
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -4
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00074",
+    "scenario": "zcx_all_points_west",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "Half the doom in play (rounded up)",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -1
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -1
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -2
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + half the doom in play (rounded up)",
+          "min": 1
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -2
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00108",
+    "scenario": "zcx_piper_at_the_gates_of_dawn",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "5 or more resources on the scenario reference card",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [
+            {
+              "prompt": "Test against an [[Elite]] enemy",
+              "modified_value": {
+                "modifier": -5
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [
+            {
+              "prompt": "5 or more resources on the scenario reference card",
+              "modified_value": {
+                "modifier": -5
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -4
+          },
+          "options": [
+            {
+              "prompt": "Test against an [[Elite]] enemy",
+              "modified_value": {
+                "modifier": -6
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00122",
+    "scenario": "zcx_bacchanalia",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "Half the number of vices you have (rounded up)",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "Investigation attempt",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "tablet",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "[[Cultist]] enemy at your location",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "Test is part of a parley action",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + half the number of vices you have (rounded up)",
+          "min": 1
+        }
+      },
+      {
+        "token": "cultist",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [
+            {
+              "prompt": "Investigation attempt",
+              "modified_value": {
+                "modifier": -5
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "tablet",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [
+            {
+              "prompt": "[[Cultist]] enemy at your location",
+              "modified_value": {
+                "modifier": -5
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "elder_thing",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [
+            {
+              "prompt": "Test is part of a parley action",
+              "modified_value": {
+                "modifier": -5
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00153",
+    "scenario": "zcx_red_sunrise",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -1
+          },
+          "options": [
+            {
+              "prompt": "[[Monster]] or [[Cultist]] enemy in your row",
+              "modified_value": {
+                "modifier": -3
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": 0
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": 0
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -2
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [
+            {
+              "prompt": "[[Monster]] or [[Cultist]] enemy in your row",
+              "modified_value": {
+                "modifier": -4
+              }
+            }
+          ]
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -1
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -1
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -3
+        }
+      }
+    ]
+  },
+  {
+    "code": "zcxc_00190",
+    "scenario": "zcx_thousand_to_one",
+    "standard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "Number of [moon] tokens sealed on investigator cards at your location",
+          "min": 0
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -3
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "type": "counter",
+        "counter": {
+          "prompt": "1 + number of [moon] tokens sealed on investigator cards at your location",
+          "min": 1
+        }
+      },
+      {
+        "token": "cultist",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "tablet",
+        "value": {
+          "modifier": -4
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -4
         }
       }
     ]
@@ -5638,20 +6282,17 @@
           "default_value": {
             "modifier": -2
           },
-          "options": [
-            {
-              "prompt": "You are at a [[Carcosa]] location",
-              "modified_value": {
-                "modifier": "auto_fail"
-              }
-            },
-            {
-              "prompt": "You are at a [[Carcosa]] location and choose to add 1 doom",
-              "modified_value": {
-                "modifier": -2
-              }
+          "options": [{
+            "prompt": "You are at a [[Carcosa]] location",
+            "modified_value": {
+              "modifier": "auto_fail"
             }
-          ]
+          },{
+            "prompt": "You are at a [[Carcosa]] location and choose to add 1 doom",
+            "modified_value": {
+              "modifier": -2
+            }
+          }]
         }
       }
     ],
@@ -5691,20 +6332,17 @@
           "default_value": {
             "modifier": -3
           },
-          "options": [
-            {
-              "prompt": "You are at a [[Carcosa]] location",
-              "modified_value": {
-                "modifier": "auto_fail"
-              }
-            },
-            {
-              "prompt": "You are at a [[Carcosa]] location and choose to add 1 doom",
-              "modified_value": {
-                "modifier": -3
-              }
+          "options": [{
+            "prompt": "You are at a [[Carcosa]] location",
+            "modified_value": {
+              "modifier": "auto_fail"
             }
-          ]
+          },{
+            "prompt": "You are at a [[Carcosa]] location and choose to add 1 doom",
+            "modified_value": {
+              "modifier": -3
+            }
+          }]
         }
       }
     ]
@@ -8015,7 +8653,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -8532,7 +9169,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -8778,7 +9414,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -9031,7 +9666,6 @@
       }
     ]
   },
-
   {
     "code": "10501",
     "scenario": "written_in_rock",
@@ -9242,7 +9876,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -10305,7 +10938,6 @@
       }
     ]
   },
-
   {
     "code": "11517",
     "scenario": "the_western_wall",
@@ -10686,7 +11318,6 @@
       }
     ],
     "hard": [
-
       {
         "token": "skull",
         "type": "counter",
@@ -10966,7 +11597,6 @@
       }
     ]
   },
-
   {
     "code": "11688a",
     "scenario": "the_doom_of_arkham_part_2",
@@ -11030,8 +11660,7 @@
       }
     ]
   },
-
-    {
+  {
     "code": "72001",
     "scenario": "film_fatale",
     "standard": [
@@ -11156,14 +11785,12 @@
           "default_value": {
             "modifier": -3
           },
-          "options": [
-            {
-              "prompt": "3 or more classes among cards you control",
-              "modified_value": {
-                "modifier": -5
-              }
+          "options": [{
+            "prompt": "3 or more classes among cards you control",
+            "modified_value": {
+              "modifier": -5
             }
-          ]
+          }]
         }
       },
       {
@@ -11173,15 +11800,13 @@
           "default_value": {
             "modifier": -2
           },
-          "options": [
-            {
-              "prompt": "Sinister Soloist at your location",
-              "modified_value": {
-                "modifier": -2,
-                "reveal_another": 1
-              }
+          "options": [{
+            "prompt": "Sinister Soloist at your location",
+            "modified_value": {
+              "modifier": -2,
+              "reveal_another": 1
             }
-          ]
+          }]
         }
       }
     ],
@@ -11207,14 +11832,12 @@
           "default_value": {
             "modifier": -4
           },
-          "options": [
-            {
-              "prompt": "3 or more classes among cards you control",
-              "modified_value": {
-                "modifier": -6
-              }
+          "options": [{
+            "prompt": "3 or more classes among cards you control",
+            "modified_value": {
+              "modifier": -6
             }
-          ]
+          }]
         }
       },
       {
@@ -11224,14 +11847,12 @@
           "default_value": {
             "modifier": -3
           },
-          "options": [
-            {
-              "prompt": "Sinister Soloist at your location",
-              "modified_value": {
-                "modifier": "auto_fail"
-              }
+          "options": [{
+            "prompt": "Sinister Soloist at your location",
+            "modified_value": {
+              "modifier": "auto_fail"
             }
-          ]
+          }]
         }
       }
     ]
@@ -11262,15 +11883,13 @@
           "default_value": {
             "modifier": -2
           },
-          "options": [
-            {
-              "prompt": "At an [[Enflamed]] location",
-              "modified_value": {
-                "modifier": -2,
-                "reveal_another": 1
-              }
+          "options": [{
+            "prompt": "At an [[Enflamed]] location",
+            "modified_value": {
+              "modifier": -2,
+              "reveal_another": 1
             }
-          ]
+          }]
         }
       },
       {
@@ -11305,15 +11924,13 @@
           "default_value": {
             "modifier": -3
           },
-          "options": [
-            {
-              "prompt": "At an [[Enflamed]] location",
-              "modified_value": {
-                "modifier": -3,
-                "reveal_another": 1
-              }
+          "options": [{
+            "prompt": "At an [[Enflamed]] location",
+            "modified_value": {
+              "modifier": -3,
+              "reveal_another": 1
             }
-          ]
+          }]
         }
       },
       {
@@ -11585,14 +12202,12 @@
           "default_value": {
             "modifier": -1
           },
-          "options": [
-            {
-              "prompt": "You are at a [[Resonant]] location",
-              "modified_value": {
-                "modifier": -2
-              }
+          "options": [{
+            "prompt": "You are at a [[Resonant]] location",
+            "modified_value": {
+              "modifier": -2
             }
-          ]
+          }]
         }
       },
       {
@@ -11934,6 +12549,100 @@
         "token": "tablet",
         "value": {
           "modifier": -4
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -5
+        }
+      }
+    ]
+  },
+  {
+    "code": "73001",
+    "scenario": "traces_to_nowhere",
+    "standard": [
+      {
+        "token": "skull",
+        "value": {
+          "modifier": -2
+        }
+      },
+      {
+        "token": "cultist",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -1
+          },
+          "options": [{
+            "prompt": "[[Syndicate]] enemy at your location",
+            "modified_value": {
+              "modifier": -1,
+              "reveal_another": 1
+            }
+          }]
+        }
+      },
+      {
+        "token": "tablet",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [{
+            "prompt": "At an [[Otherworld]] location",
+            "modified_value": {
+              "modifier": -4
+            }
+          }]
+        }
+      },
+      {
+        "token": "elder_thing",
+        "value": {
+          "modifier": -4
+        }
+      }
+    ],
+    "hard": [
+      {
+        "token": "skull",
+        "value": {
+          "modifier": -3
+        }
+      },
+      {
+        "token": "cultist",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -2
+          },
+          "options": [{
+            "prompt": "[[Syndicate]] enemy at your location",
+            "modified_value": {
+              "modifier": -2,
+              "reveal_another": 1
+            }
+          }]
+        }
+      },
+      {
+        "token": "tablet",
+        "type": "condition",
+        "condition": {
+          "default_value": {
+            "modifier": -3
+          },
+          "options": [{
+            "prompt": "At an [[Otherworld]] location",
+            "modified_value": {
+              "modifier": -5
+            }
+          }]
         }
       },
       {

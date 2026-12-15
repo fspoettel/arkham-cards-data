@@ -96,3 +96,9 @@ msgstr ""
 
 msgid "Circus Ex Mortis"
 msgstr ""
+
+msgid "The Turning Gear"
+msgstr ""
+
+msgid "The Scientist"
+msgstr ""

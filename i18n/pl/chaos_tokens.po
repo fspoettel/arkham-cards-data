@@ -959,19 +959,85 @@ msgid "You are at a [[Resonant]] location"
 msgstr ""
 
 msgid "Number of copies of Unfinished Business in the victory display"
-msgstr ""
+msgstr "Liczba kopii Niedokończonych spraw w puli zwycięstwa"
 
 msgid "Number of cards attached to The Beyond"
-msgstr ""
+msgstr "Liczba kart dołączonych do Zaświatów"
 
 msgid "Number of [[Spectral]] locations in play"
-msgstr ""
+msgstr "Liczba lokalizacji z cechą [[Widmowy]] w grze"
 
 msgid "There is a [[Geist]] enemy at your location"
-msgstr ""
+msgstr "W twojej lokalizacji znajduje się wróg z cechą [[Echo duszy]]"
 
 msgid "There is a [blood] token sealed on you"
-msgstr ""
+msgstr "Na twoim badaczu jest zapieczętowany żeton [blood]"
 
 msgid "Number of [blood] tokens sealed on you"
+msgstr "Liczba żetonów [blood] zapieczętowanych na twoim badaczu"
+
+msgid "[[Syndicate]] enemy at your location"
+msgstr "W twojej lokalizacji znajduje się wróg z cechą [[Syndykat]]"
+
+msgid "At an [[Otherworld]] location"
+msgstr "Znajdujesz się w lokalizacji z cechą [[Inne światy]]"
+
+msgid "The number of [[Creature]] enemies in play"
+msgstr ""
+
+msgid "Test against a [[Creature]] enemy"
+msgstr ""
+
+msgid "1 + the number of [[Creature]] enemies in play"
+msgstr ""
+
+msgid "The number of locations connected to Circus Encampment"
+msgstr ""
+
+msgid "[moon] token revealed during this test"
+msgstr ""
+
+msgid "1 + the number of locations connected to Circus Encampment"
+msgstr ""
+
+msgid "Half the number of [[Bystander]] cards in the victory display (rounded up)"
+msgstr ""
+
+msgid "1 + half the number of [[Bystander]] cards in the victory display (rounded up)"
+msgstr ""
+
+msgid "Half the doom in play (rounded up)"
+msgstr ""
+
+msgid "1 + half the doom in play (rounded up)"
+msgstr ""
+
+msgid "5 or more resources on the scenario reference card"
+msgstr ""
+
+msgid "Test against an [[Elite]] enemy"
+msgstr ""
+
+msgid "Half the number of vices you have (rounded up)"
+msgstr ""
+
+msgid "Investigation attempt"
+msgstr ""
+
+msgid "[[Cultist]] enemy at your location"
+msgstr ""
+
+msgid "Test is part of a parley action"
+msgstr ""
+
+msgid "1 + half the number of vices you have (rounded up)"
+msgstr ""
+
+msgid "[[Monster]] or [[Cultist]] enemy in your row"
+msgstr ""
+
+msgid "Number of [moon] tokens sealed on investigator cards at your location"
+msgstr ""
+
+msgid "1 + number of [moon] tokens sealed on investigator cards at your location"
 msgstr ""
